@@ -24,7 +24,9 @@ Picture this: You're cruising down the road, and your car becomes an extension o
 Highlighting Key Features:
 
 Touchscreen Interface: With a vibrant touchscreen interface, navigating through your favorite apps, music, and maps becomes as intuitive as tapping your smartphone. The large display ensures clarity and ease of use, even while on the move.
+
 Voice Commands: Say goodbye to fumbling with buttons while driving. With Apple CarPlay's voice commands, you can make calls, send messages, and control various functions hands-free. Simply activate Siri and let your voice do the talking.
+
 App Integration: Your favorite apps, now seamlessly integrated into your driving experience. Whether it's streaming music, checking the weather, or navigating to your destination, Apple CarPlay brings a suite of compatible apps right to your fingertips.
 In essence, Double Din Apple CarPlay Stereos not only elevate your driving experience but also prioritize safety and convenience. With intuitive controls and seamless integration, they're more than just stereos—they're your ultimate driving companion.
 
@@ -39,6 +41,7 @@ Enhanced Navigation: With a Double Din Apple CarPlay Stereo, navigation becomes 
 Entertainment Options: Picture this - long drives with access to your favorite music, podcasts, and audiobooks right at your fingertips. A Double Din Apple CarPlay Stereo opens up a world of entertainment possibilities. Enjoy your personalized playlists or discover new tunes without taking your eyes off the road.
 
 Hands-Free Communication: Safety on the road is paramount, and with hands-free communication features, you can stay connected while keeping your focus on driving. Answer calls, send texts, or dictate messages using Siri integration, ensuring you never miss an important conversation while on the go.
+
 Upgrading to a Double Din Apple CarPlay Stereo isn't just about adding tech to your vehicle; it's about enhancing your driving experience. With improved navigation, endless entertainment options, and seamless hands-free communication, each journey becomes more enjoyable and stress-free. Say hello to the future of car entertainment and connectivity.
 
 ## Installation and Compatibility
